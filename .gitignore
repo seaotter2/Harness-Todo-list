@@ -55,3 +55,13 @@ coverage/
 # README 파일은 유지
 !logs/README.md
 !logs/screenshots/README.md
+
+# Todo App specific
+node_modules/
+dist/
+*.log
+.env.local
+.DS_Store
+
+# Testing
+coverage/
