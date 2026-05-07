@@ -77,7 +77,7 @@ npm run type-check
 
 ## 📁 프로젝트 구조
 
-\`\`\`
+```
 src/
 ├── components/          # React 컴포넌트
 │   ├── TodoApp.tsx     # 메인 앱 컴포넌트
@@ -96,7 +96,7 @@ src/
 │   └── setup.ts
 ├── App.tsx
 └── main.tsx
-\`\`\`
+```
 
 ## 🎨 디자인 시스템
 
